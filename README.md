@@ -23,6 +23,7 @@ Atualmente atuo como **Estagiário de TI na Dataprev**, onde sustento dashboards
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📫 Contato
+## 📫 Contato & Portfólio
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://joaquimmateusportfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateus-joaquim/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mateusjoaquim10@gmail.com)
